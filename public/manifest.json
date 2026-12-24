@@ -1,0 +1,15 @@
+{
+  "name": "Rolling 90: Schengen day counter",
+  "short_name": "Rolling 90",
+  "id": "/rolling90/",
+  "start_url": "/rolling90/",
+  "scope": "/rolling90/",
+  "display": "standalone",
+  "background_color": "#f4edf0",
+  "theme_color": "#f4edf0",
+  "icons": [
+    { "src": "/rolling90/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/rolling90/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/rolling90/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

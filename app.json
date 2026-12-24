@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Rolling 90",
+    "slug": "rolling90",
+    "version": "1.0.0",
+    "platforms": [
+      "web"
+    ],
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-localization"
+    ],
+    "scheme": "rolling90",
+    "experiments": {
+      "baseUrl": "/rolling90"
+    }
+  }
+}
