@@ -47,4 +47,8 @@ npm run build      # static site in dist/
 
 The site is built for the `/rolling90/` path. To host a fork elsewhere, change it in `app.json`, `public/` and `scripts/pwa.mjs`.
 
+## Support
+
+Rolling 90 is free and stays free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/dmouha).
+
 MIT licence. Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). See [CONTRIBUTING.md](CONTRIBUTING.md).
