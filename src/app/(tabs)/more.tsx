@@ -5,7 +5,7 @@ import { saveBackup } from '../../lib/backup';
 import { toDay } from '../../lib/core';
 import { date as nice, LANG_NAMES, language, LANGS, personName, tr } from '../../lib/i18n';
 import { isInstalled, isIos } from '../../lib/device';
-import { PRIVACY_URL, SUPPORT_EMAIL } from '../../lib/config';
+import { PRIVACY_URL, SUPPORT_EMAIL, SUPPORT_URL } from '../../lib/config';
 import { fingerprint, icsFile, reminders } from '../../lib/ics';
 import { makePdf } from '../../lib/pdfDraw';
 import { backedUp, tripCount } from '../../lib/state';
@@ -55,6 +55,6 @@ export default function More() {
       <T>{tr('how.disclaimer')}</T>
       <Link label={tr('how.official')} url="https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en" /></View>
     <View><T kind="h2">{tr('privacy.title')}</T><T style={{ marginTop: 8 }}>{tr('privacy.text')}</T>
-      {!!PRIVACY_URL && <Link label={tr('privacy.title')} url={PRIVACY_URL} />}{!!SUPPORT_EMAIL && <Link label={SUPPORT_EMAIL} url={`mailto:${SUPPORT_EMAIL}`} />}</View>
+      {!!SUPPORT_URL && <Link label={tr('support')} url={SUPPORT_URL} />}{!!PRIVACY_URL && <Link label={tr('privacy.title')} url={PRIVACY_URL} />}{!!SUPPORT_EMAIL && <Link label={SUPPORT_EMAIL} url={`mailto:${SUPPORT_EMAIL}`} />}</View>
   </Screen>;
 }
